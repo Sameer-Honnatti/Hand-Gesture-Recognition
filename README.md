@@ -36,7 +36,7 @@ The primary objectives of this project are:
 
 ## 4. Supported Hand Gestures
 
-The system is designed to recognize the following four hand gesture categories:
+The dataset used in the project contains four predefined gesture categories:
 
 | Gesture | Description |
 |---|---|
@@ -84,35 +84,77 @@ Based on the recognized gesture, the application can trigger corresponding compu
 
 ## 7. Project Architecture
 
+The overall workflow of the system is illustrated below:
+
 ```text
-Webcam Input
-     |
-     v
-Video Frame Acquisition
-     |
-     v
-Image Processing (OpenCV)
-     |
-     v
-Hand Detection (MediaPipe)
-     |
-     v
-Hand Landmark Extraction
-     |
-     v
-Gesture Recognition Model
-     |
-     v
-Gesture Classification
-     |
-     v
-Computer Interaction
-     |
-     v
-Touchless Interface
+             Webcam Input
+                  |
+                  v
+         Video Frame Acquisition
+                  |
+                  v
+       Image Processing (OpenCV)
+                  |
+                  v
+        Hand Detection (MediaPipe)
+                  |
+                  v
+        Hand Landmark Extraction
+                  |
+                  v
+        Gesture Recognition Model
+                  |
+                  v
+          Gesture Classification
+                  |
+                  v
+         Computer Interaction
+                  |
+                  v
+           Touchless Interface
 ```
 
-## 8. Project Structure
+## 8. Project Screenshots
+
+The following screenshots demonstrate the real-time gesture recognition interface and model training performance.
+
+### 8.1 Real-Time Hand Gesture Recognition
+
+The system detects hand landmarks through the webcam and displays the corresponding recognized gesture and finger positions.
+
+**Volume Up**
+
+![Volume Up Gesture](hand_gesture_screenshots/gesture-volume-up.webp)
+
+**Volume Down**
+
+![Volume Down Gesture](hand_gesture_screenshots/gesture-volume-down.webp)
+
+**Play/Pause**
+
+![Play Pause Gesture](hand_gesture_screenshots/gesture-play-pause.webp)
+
+**Next Song**
+
+![Next Song Gesture](hand_gesture_screenshots/gesture-next-song.webp)
+
+**Open App**
+
+![Open App Gesture](hand_gesture_screenshots/gesture-open-app.webp)
+
+### 8.2 Model Training Performance
+
+The following graphs illustrate the training and validation accuracy and loss across multiple epochs.
+
+**Model Accuracy**
+
+![Model Accuracy](hand_gesture_screenshots/model-accuracy.webp)
+
+**Model Loss**
+
+![Model Loss](hand_gesture_screenshots/model-loss.webp)
+
+## 9. Project Structure
 
 ```text
 Hand-Gesture-Recognition/
@@ -122,6 +164,15 @@ Hand-Gesture-Recognition/
 │   ├── open_palm/
 │   ├── thumbs_up/
 │   └── two_fingers/
+│
+├── hand_gesture_screenshots/
+│   ├── gesture-volume-up.webp
+│   ├── gesture-volume-down.webp
+│   ├── gesture-play-pause.webp
+│   ├── gesture-next-song.webp
+│   ├── gesture-open-app.webp
+│   ├── model-accuracy.webp
+│   └── model-loss.webp
 │
 ├── main.py
 ├── ai_gesture_control.py
@@ -150,7 +201,7 @@ Hand-Gesture-Recognition/
 | `dip_cv_demo.py` | Demonstrates digital image processing and computer vision operations. |
 | `gesture_model.h5` | Saved trained gesture recognition model. |
 
-## 9. Installation and Setup
+## 10. Installation and Setup
 
 ### Prerequisites
 
@@ -191,7 +242,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## 10. How to Run the Project
+## 11. How to Run the Project
 
 1. Connect a webcam to your computer.
 2. Open the project folder in Visual Studio Code.
@@ -208,7 +259,7 @@ python main.py
 
 **Note:** The trained model file is included in the repository. The application also requires a working webcam and compatible Python dependencies.
 
-## 11. Applications
+## 12. Applications
 
 The concepts explored in this project can be applied in:
 
@@ -219,14 +270,14 @@ The concepts explored in this project can be applied in:
 - Smart Device Interaction
 - Computer Vision-Based Automation
 
-## 12. Limitations
+## 13. Limitations
 
 - The system currently supports a limited number of predefined gestures.
 - Recognition performance may vary depending on lighting conditions and camera quality.
 - Hand visibility and positioning can influence detection accuracy.
 - The current implementation is designed as an academic prototype rather than a production-ready application.
 
-## 13. Future Enhancements
+## 14. Future Enhancements
 
 - Expand the system to recognize additional hand gestures.
 - Improve recognition performance under different lighting conditions.
@@ -235,7 +286,7 @@ The concepts explored in this project can be applied in:
 - Extend the system towards smart home and IoT-based applications.
 - Develop a more interactive graphical user interface.
 
-## 14. Learning Outcomes
+## 15. Learning Outcomes
 
 This project provided practical exposure to:
 
@@ -246,7 +297,7 @@ This project provided practical exposure to:
 - Integration of AI models with computer applications.
 - Development of Python-based AI applications.
 
-## 15. Author
+## 16. Author
 
 **Sameer Honnatti**
 
