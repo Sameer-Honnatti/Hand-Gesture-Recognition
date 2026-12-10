@@ -1,47 +1,118 @@
 # Hand Gesture Recognition for Touchless Interfaces
 
-A real-time hand gesture recognition system that enables users to interact with a computer through hand gestures without physically touching input devices. The project combines Computer Vision, Deep Learning, and gesture-based control to provide a touchless interaction experience.
+**A Computer Vision and Deep Learning Based Academic Project**
 
-## Overview
+## 1. Project Overview
 
-This project focuses on developing an intelligent touchless interface using hand gesture recognition. It uses a webcam to capture hand movements, MediaPipe to detect hand landmarks, and Deep Learning techniques to recognize predefined gestures.
+Hand Gesture Recognition for Touchless Interfaces is an academic project developed to explore the use of Artificial Intelligence, Computer Vision, and Deep Learning for enabling contactless human-computer interaction.
 
-The recognized gestures can be used to perform computer interaction tasks, making the system a step towards more natural and contactless human-computer interaction.
+The system uses a webcam to capture real-time hand movements, identifies hand landmarks using MediaPipe, and recognizes predefined hand gestures using a trained deep learning model.
 
-## Features
+The recognized gestures can be used to perform computer interaction tasks without requiring physical contact with a keyboard or mouse.
 
-- **Real-Time Hand Detection:** Detects and tracks hand movements using a webcam.
-- **Hand Landmark Detection:** Identifies key hand landmarks using MediaPipe.
-- **Gesture Recognition:** Recognizes predefined hand gestures using a trained deep learning model.
-- **Touchless Interaction:** Enables computer interaction through hand gestures.
-- **Gesture-Based Control:** Uses PyAutoGUI to support gesture-based system control.
-- **Computer Vision Processing:** Applies OpenCV for image processing and real-time video handling.
-- **Model Training and Evaluation:** Includes scripts for training and comparing gesture recognition models.
+This project demonstrates how hand gesture recognition can be integrated with computer vision techniques to create a simple and interactive touchless interface.
 
-## Supported Hand Gestures
+## 2. Project Objectives
 
-The system uses the following gesture categories:
+The primary objectives of this project are:
+
+- To develop a real-time hand gesture recognition system using computer vision.
+- To detect and track hand movements through webcam input.
+- To identify hand landmarks using MediaPipe.
+- To implement deep learning techniques for gesture classification.
+- To enable basic computer interaction through recognized hand gestures.
+- To explore the practical applications of AI-based touchless interfaces.
+
+## 3. Key Features
+
+- **Real-Time Hand Detection:** Captures and detects hand movements using a webcam.
+- **Hand Landmark Tracking:** Identifies important hand landmarks using MediaPipe.
+- **Gesture Classification:** Recognizes predefined hand gestures using a trained deep learning model.
+- **Touchless Interaction:** Enables computer interaction without direct physical contact.
+- **Gesture-Based Control:** Integrates PyAutoGUI for computer control through recognized gestures.
+- **Dataset Collection:** Includes functionality for collecting hand gesture image data.
+- **Model Training:** Provides scripts for training and evaluating gesture recognition models.
+- **Model Comparison:** Includes functionality to experiment with and compare different models.
+
+## 4. Supported Hand Gestures
+
+The system is designed to recognize the following four hand gesture categories:
 
 | Gesture | Description |
 |---|---|
-| Fist | Closed hand gesture |
-| Open Palm | Fully opened hand |
-| Thumbs Up | Thumb raised gesture |
-| Two Fingers | Two-finger gesture |
+| Fist | A closed hand gesture |
+| Open Palm | An open hand with fingers extended |
+| Thumbs Up | A gesture with the thumb raised |
+| Two Fingers | A gesture with two fingers extended |
 
-## Technologies Used
+## 5. Technologies and Tools Used
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| Python | Core programming language |
-| OpenCV | Image processing and webcam access |
+| Python | Core development and implementation |
+| OpenCV | Real-time image processing and webcam access |
 | MediaPipe | Hand detection and landmark tracking |
-| TensorFlow / Keras | Deep learning and gesture classification |
-| NumPy | Numerical computations |
-| PyAutoGUI | Computer interaction and automation |
-| Matplotlib | Model training visualization |
+| TensorFlow | Deep learning model development |
+| Keras | Neural network model training and loading |
+| NumPy | Numerical operations and data processing |
+| PyAutoGUI | Gesture-based computer interaction |
+| Matplotlib | Visualization of training results |
 
-## Project Structure
+## 6. System Methodology
+
+The project follows a sequence of image acquisition, hand detection, landmark extraction, gesture recognition, and computer interaction.
+
+### Step 1: Image Acquisition
+
+The webcam captures live video frames that serve as input to the gesture recognition system.
+
+### Step 2: Hand Detection
+
+OpenCV processes the captured frames, while MediaPipe identifies the presence of a hand in the video stream.
+
+### Step 3: Hand Landmark Tracking
+
+MediaPipe detects and tracks 21 key landmarks on the hand, providing information about finger positions and hand structure.
+
+### Step 4: Gesture Recognition
+
+The captured hand information is processed by the trained deep learning model to identify the corresponding gesture.
+
+### Step 5: Touchless Computer Interaction
+
+Based on the recognized gesture, the application can trigger corresponding computer interaction actions through PyAutoGUI.
+
+## 7. Project Architecture
+
+```text
+Webcam Input
+     |
+     v
+Video Frame Acquisition
+     |
+     v
+Image Processing (OpenCV)
+     |
+     v
+Hand Detection (MediaPipe)
+     |
+     v
+Hand Landmark Extraction
+     |
+     v
+Gesture Recognition Model
+     |
+     v
+Gesture Classification
+     |
+     v
+Computer Interaction
+     |
+     v
+Touchless Interface
+```
+
+## 8. Project Structure
 
 ```text
 Hand-Gesture-Recognition/
@@ -66,27 +137,47 @@ Hand-Gesture-Recognition/
 └── README.md
 ```
 
-## Installation and Setup
+### Description of Important Files
 
-### 1. Clone the Repository
+| File | Description |
+|---|---|
+| `main.py` | Main application for real-time hand gesture recognition. |
+| `ai_gesture_control.py` | Implements AI-based gesture control functionality. |
+| `collect_data.py` | Used for collecting hand gesture image data. |
+| `train_model.py` | Contains the initial model training implementation. |
+| `train_model_new.py` | Contains an updated model training implementation. |
+| `compare_models.py` | Used for experimenting with and comparing models. |
+| `dip_cv_demo.py` | Demonstrates digital image processing and computer vision operations. |
+| `gesture_model.h5` | Saved trained gesture recognition model. |
+
+## 9. Installation and Setup
+
+### Prerequisites
+
+- Python 3.x
+- Visual Studio Code or another Python IDE
+- Webcam
+- Git
+
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Hand-Gesture-Recognition.git
+git clone https://github.com/Sameer-Honnatti/Hand-Gesture-Recognition.git
 ```
 
-### 2. Navigate to the Project Directory
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd Hand-Gesture-Recognition
 ```
 
-### 3. Create a Virtual Environment
+### Step 3: Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the Virtual Environment
+### Step 4: Activate the Virtual Environment
 
 For Windows:
 
@@ -94,66 +185,68 @@ For Windows:
 venv\Scripts\activate
 ```
 
-### 5. Install Dependencies
+### Step 5: Install Required Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## How to Run
+## 10. How to Run the Project
 
-Connect a webcam to your computer and execute:
+1. Connect a webcam to your computer.
+2. Open the project folder in Visual Studio Code.
+3. Ensure the required dependencies are installed.
+4. Execute the main application:
 
 ```bash
 python main.py
 ```
 
-The application will access the webcam, detect hand landmarks, recognize gestures, and process the corresponding interactions.
+5. Allow webcam access when prompted.
+6. Show the supported hand gestures in front of the camera.
+7. The application will detect the hand, recognize the gesture, and process the corresponding interaction.
 
-To explore other project functionalities, the following scripts are also available:
+**Note:** The trained model file is included in the repository. The application also requires a working webcam and compatible Python dependencies.
 
-- `ai_gesture_control.py` – Gesture-based computer control.
-- `collect_data.py` – Hand gesture dataset collection.
-- `train_model.py` – Model training.
-- `train_model_new.py` – Updated model training.
-- `compare_models.py` – Model comparison.
-- `dip_cv_demo.py` – Digital image processing and computer vision demonstration.
+## 11. Applications
 
-## Machine Learning Model
-
-The project uses a trained deep learning model for hand gesture classification.
-
-**Model File:** `gesture_model.h5`
-
-The model is used alongside computer vision techniques to recognize predefined hand gestures from real-time input.
-
-## Applications
+The concepts explored in this project can be applied in:
 
 - Touchless Human-Computer Interaction
-- Smart Device Control
-- Accessibility Solutions
+- Gesture-Based Computer Control
 - Contactless User Interfaces
-- Gesture-Based Automation
+- Accessibility-Oriented Applications
+- Smart Device Interaction
+- Computer Vision-Based Automation
 
-## Future Enhancements
+## 12. Limitations
 
-- Support for additional hand gestures.
-- Improved recognition accuracy under different lighting conditions.
-- Integration with smart home devices.
-- Enhanced gesture-based desktop navigation.
-- Development of a more interactive user interface.
+- The system currently supports a limited number of predefined gestures.
+- Recognition performance may vary depending on lighting conditions and camera quality.
+- Hand visibility and positioning can influence detection accuracy.
+- The current implementation is designed as an academic prototype rather than a production-ready application.
 
-## Learning Outcomes
+## 13. Future Enhancements
 
-Through this project, I gained practical experience in:
+- Expand the system to recognize additional hand gestures.
+- Improve recognition performance under different lighting conditions.
+- Introduce more advanced gesture-based computer controls.
+- Explore improved deep learning architectures.
+- Extend the system towards smart home and IoT-based applications.
+- Develop a more interactive graphical user interface.
+
+## 14. Learning Outcomes
+
+This project provided practical exposure to:
 
 - Computer Vision and real-time image processing.
-- Hand landmark detection using MediaPipe.
+- Hand detection and landmark tracking using MediaPipe.
 - Deep Learning and gesture classification using TensorFlow.
 - Dataset collection and model training.
-- Integrating AI models with real-world computer applications.
+- Integration of AI models with computer applications.
+- Development of Python-based AI applications.
 
-## Author
+## 15. Author
 
 **Sameer Honnatti**
 
@@ -161,4 +254,8 @@ Artificial Intelligence and Data Science
 
 Nitte Meenakshi Institute of Technology (NMIT)
 
+**GitHub:** [Sameer-Honnatti](https://github.com/Sameer-Honnatti)
+
 ---
+
+*Developed as part of an academic internal project to explore practical applications of Artificial Intelligence, Deep Learning, and Computer Vision.*
